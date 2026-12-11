@@ -9,6 +9,13 @@ window.TE_CONFIG = {
   contactEmail: 'travelegadi@gmail.com', // email per le richieste dirette, per esempio info@dominio.it
   whatsapp: '',          // numero WhatsApp con prefisso e senza spazi né +, per esempio 393331234567
 
+  /* SOCIAL: finché un indirizzo è vuoto il pulsante si vede ma non porta da nessuna parte */
+  social: {
+    instagram: '',
+    facebook: '',
+    tiktok: ''
+  },
+
   /* ANTI-SPAM (facoltativo) */
   turnstileSiteKey: '0x4AAAAAAF_hi7lxjJwn2Lgn', // chiave del sito di Cloudflare Turnstile (Site Key, è pubblica); la Secret Key va solo nelle proprietà dello script Google
 

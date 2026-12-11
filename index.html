@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Travel Egadi | Porta la tua attività nell'app delle Egadi</title>
-<meta name="description" content="Zero commissioni per chi ospita e organizza esperienze alle Egadi. Travel Egadi è l'unica app dedicata al territorio che valorizza il tuo lavoro: quota di lancio di 79,99 € all'anno.">
+<title>Travel Egadi | L'app delle Egadi sta per arrivare</title>
+<meta name="description" content="Zero commissioni per chi ospita e organizza esperienze alle Egadi. Travel Egadi è l'unica app dedicata al territorio che valorizza il tuo lavoro. In arrivo.">
 <meta name="theme-color" content="#1070B8">
-<meta property="og:title" content="Travel Egadi | Porta la tua attività nell'app delle Egadi">
-<meta property="og:description" content="Zero commissioni, contatto diretto con i turisti e visibilità totale: quota di lancio di 79,99 € all'anno per chi sale a bordo adesso.">
+<meta property="og:title" content="Travel Egadi | L'app delle Egadi sta per arrivare">
+<meta property="og:description" content="Zero commissioni, contatto diretto con i turisti e visibilità totale. L'app di Favignana, Levanzo e Marettimo sta per arrivare.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:image" content="https://riccardogenco.github.io/sitovetrina_marettimo/assets/og.jpg">
@@ -227,53 +227,28 @@
   figure img { width: 100%; height: clamp(220px, 38vw, 480px); object-fit: cover; border-radius: 36px; }
   figcaption { margin-top: 12px; font-size: 16px; color: var(--slate); }
 
-  /* ===== Modulo di adesione ===== */
-  .join-wrap { background: var(--white); padding: 0 var(--gutter) 72px; }
-  .join { background: var(--sun); border-radius: 44px; padding: clamp(28px, 6vw, 80px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 36px clamp(28px, 5vw, 72px); align-items: start; }
-  .join h2 { margin: 0 0 18px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; font-size: clamp(36px, 4.6vw, 62px); color: var(--ink); max-width: 11ch; text-wrap: balance; }
-  .join .txt p { margin: 0 0 16px; max-width: 36ch; }
-  .fee { margin: 0 0 12px; }
-  .incl { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 8px; }
-  .incl li { position: relative; padding-left: 30px; }
-  .incl li::before { content: ""; position: absolute; left: 0; top: .32em; width: 18px; height: 18px; border-radius: 50%; background: var(--sea) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center / 12px no-repeat; }
-  .offer { margin: 24px 0 !important; padding: 16px 20px; border-radius: 20px; background: rgba(255,255,255,.55); font-weight: 600; }
-  .who-behind { font-size: 17px; padding-top: 16px; border-top: 2px solid rgba(20,40,60,.25); }
-  .direct { margin-top: 20px; display: none; gap: 10px; flex-wrap: wrap; }
-  .direct.on { display: flex; }
-
-  .card { background: var(--white); border-radius: 32px; padding: clamp(22px, 3.4vw, 40px); box-shadow: 0 24px 60px rgba(20,40,60,.18); }
-  .mode { border: 0; margin: 0 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-  .mode label { cursor: pointer; }
-  .mode input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-  .mode span { display: inline-block; padding: 10px 20px; border-radius: 999px; font-weight: 600; box-shadow: inset 0 0 0 2px var(--slate); color: var(--slate); transition: background-color .15s ease, color .15s ease; }
-  .mode input:checked + span { background: var(--sea); color: var(--white); box-shadow: none; }
-  .mode input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 3px; }
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
-  .full { grid-column: 1 / -1; }
-  .f label { display: block; font-weight: 600; font-size: 16px; margin-bottom: 6px; color: var(--slate); }
-  .f input[type=text], .f input[type=email], .f input[type=tel], .f select, .f textarea { width: 100%; padding: 13px 16px; border-radius: 16px; border: 2px solid #9DB4CA; background: var(--white); color: var(--ink); line-height: 1.3; }
-  .f select { appearance: none; background: var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23406890' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center / 20px; padding-right: 44px; }
-  .f textarea { min-height: 112px; resize: vertical; }
-  .f input:focus, .f select:focus, .f textarea:focus { outline: 3px solid var(--sea); outline-offset: 1px; border-color: var(--sea); }
-  .req { color: var(--sea-dark); }
-  .consent { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; }
-  .consent input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--sea); }
-  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-  .send { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
-  .send .btn[disabled] { opacity: .6; cursor: progress; transform: none; }
-  .status { margin: 16px 0 0; font-weight: 600; min-height: 1.4em; }
-  .status.ok { color: #0B6B3A; }
-  .status.err { color: #A22A1D; }
-  .thanks { display: none; }
-  .thanks h3 { margin: 0 0 10px; font-size: 32px; line-height: 1.1; color: var(--slate); font-weight: 800; letter-spacing: -0.02em; }
-  .sent form { display: none; }
-  .sent .thanks { display: block; }
+  /* ===== Carosello ===== */
+  .carousel { margin: 48px 0 0; }
+  .track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 36px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; position: relative; scroll-snap-align: start; }
+  .slide img { width: 100%; height: clamp(220px, 38vw, 480px); object-fit: cover; }
+  .slide figcaption { position: absolute; left: 18px; bottom: 18px; margin: 0; padding: 8px 20px; border-radius: 999px; background: var(--sun); color: var(--ink); font-weight: 800; font-size: 18px; }
+  .car-nav { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 14px; }
+  .car-nav button { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--sea); color: var(--white); font-size: 26px; line-height: 1; cursor: pointer; }
+  .dots { display: flex; gap: 10px; }
+  .dots i { width: 10px; height: 10px; border-radius: 50%; background: #C5D6E6; }
+  .dots i.on { background: var(--sea); }
 
   footer { background: var(--cream); padding: 56px var(--gutter) 40px; }
   .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 40px; align-items: center; }
   .foot nav { display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 600; }
   .foot nav a { text-decoration: none; }
   .foot nav a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--sea); text-underline-offset: 6px; }
+  .foot-extra { margin-top: 28px; }
+  .social { display: flex; flex-wrap: wrap; gap: 10px; }
+  .social a { text-decoration: none; font-weight: 600; font-size: 16px; padding: 8px 18px; border-radius: 999px; box-shadow: inset 0 0 0 2px var(--slate); color: var(--slate); }
+  .prov { padding: 18px 22px; border: 2px dashed var(--slate); border-radius: 14px; color: var(--slate); font-size: 14px; font-weight: 600; max-width: 260px; text-align: center; }
   .legal { margin: 36px 0 0; font-size: 15px; color: var(--slate); display: flex; flex-wrap: wrap; gap: 6px 28px; }
 
   /* ===== Schermi medi e piccoli ===== */
@@ -290,7 +265,7 @@
     .brand { font-size: 19px; }
     .brand img { width: 38px; height: 38px; }
     .top nav a.btn { padding: 10px 16px; font-size: 15px; }
-    .steps, .rows li, .join { grid-template-columns: 1fr; }
+    .rows li { grid-template-columns: 1fr; }
     .chapters { grid-template-columns: 1fr; }
     .chap { min-height: 320px; padding: 26px; }
 
@@ -305,26 +280,15 @@
     .anim .ticks { display: none; }
     .screen { border-width: 6px; border-radius: 28px; }
     .why { border-radius: 36px 36px 0 0; padding-top: 64px; }
-    .join { border-radius: 32px; }
-  }
-  .dock { display: none; }
-  @media (max-width: 900px) {
-    .dock { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(251, 243, 170, .96); box-shadow: 0 -6px 24px rgba(20, 40, 60, .16); transform: translateY(110%); transition: transform .3s var(--ease); }
-    .dock.show { transform: none; }
-    .dock .btn { flex: 1; justify-content: center; text-align: center; padding: 13px 14px; font-size: 16px; }
-    .dock .btn[hidden] { display: none; }
-    .btn-wa { background: #1FA855; color: #fff; }
-    footer { padding-bottom: 96px; }
   }
   @media (max-width: 600px) {
     .cards { grid-template-columns: 1fr; }
-    .grid { grid-template-columns: 1fr; }
   }
   @media (max-height: 560px) and (min-width: 901px) { .clock b { font-size: 64px; } .anim .chap h2 { font-size: 40px; } }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .phone-frame, .hint i::after { animation: none; }
-    .btn, .mode span { transition: none !important; }
+    .btn { transition: none !important; }
   }
 </style>
 </head>
@@ -334,9 +298,8 @@
   <a class="brand" href="#"><img src="assets/logo-icona.png" alt="" width="44" height="44">Travel Egadi</a>
   <nav aria-label="Principale">
     <a href="#giornata">La giornata</a>
-    <a href="#perche">Perché aderire</a>
+    <a href="#perche">Perché Travel Egadi</a>
     <a href="#isole">Le isole</a>
-    <a class="btn btn-sea" href="#aderisci" data-mode="Adesione">Aderisci</a>
   </nav>
 </header>
 
@@ -345,11 +308,7 @@
     <div class="hero-text">
       <h1 id="titolo">Stanco di regalare percentuali altissime ai colossi del web?</h1>
       <p class="lead">Basta con le commissioni esagerate delle grandi piattaforme. Arriva Travel Egadi, l'unica app dedicata al territorio che valorizza il tuo lavoro.</p>
-      <div class="actions">
-        <a class="btn btn-sea" href="#aderisci" data-mode="Adesione">Aderisci al progetto</a>
-        <a class="btn btn-ghost" href="#aderisci" data-mode="Informazioni">Chiedi informazioni</a>
-      </div>
-      <p class="soon">L'app è già disponibile su <a href="https://apps.apple.com/it/app/travel-egadi/id6743756113" target="_blank" rel="noopener">App Store</a> e <a href="https://play.google.com/store/apps/details?id=com.marcobaldocchi.app_egadi" target="_blank" rel="noopener">Google Play</a>.</p>
+      <p class="soon">L'app sta per arrivare su App Store e Google Play.</p>
     </div>
     <div class="scene" aria-hidden="true">
       <div class="sun"></div>
@@ -361,7 +320,7 @@
           <div class="a-cats"><span><svg viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>Dormire</span><span><svg viewBox="0 0 24 24"><path d="M12 3v11M12 4l6 9h-6M3 17l2 3h14l2-3z"/></svg>Esperienze</span><span><svg viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/></svg>Mangiare</span><span><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mappa</span></div>
           <p class="a-h">In evidenza</p>
           <div class="a-card"><div class="ph-img"><img src="assets/photos/web/porto-giorno-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Camera con terrazza</b><small>Marettimo · Bed and breakfast</small><span class="a-stars">★★★★★</span></div></div>
-          <div class="a-card"><div class="ph-img"><img src="assets/photos/web/marettimo-dall-alto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Appartamento sul porto</b><small>Marettimo · Casa vacanze</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-card"><div class="ph-img"><img src="assets/photos/segnaposto/favignana-1.svg" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Appartamento sul porto</b><small>Favignana · Casa vacanze</small><span class="a-stars">★★★★★</span></div></div>
         </div></div></div>
     </div>
     <svg class="waves" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
@@ -385,10 +344,10 @@
     <div class="stage" id="stage">
       <div class="bg" aria-hidden="true">
         <img src="assets/photos/web/marettimo-dall-alto-1600.webp" srcset="assets/photos/web/marettimo-dall-alto-900.webp 900w, assets/photos/web/marettimo-dall-alto-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067">
-        <img src="assets/photos/web/grotta-azzurra-1600.webp" srcset="assets/photos/web/grotta-azzurra-900.webp 900w, assets/photos/web/grotta-azzurra-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" loading="lazy">
-        <img src="assets/photos/web/arco-faraglione-1600.webp" srcset="assets/photos/web/arco-faraglione-900.webp 900w, assets/photos/web/arco-faraglione-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" loading="lazy">
+        <img src="assets/photos/segnaposto/favignana-1.svg" alt="" width="1600" height="1067" loading="lazy">
+        <img src="assets/photos/segnaposto/levanzo-1.svg" alt="" width="1600" height="1067" loading="lazy">
         <img src="assets/photos/web/porto-sera-1600.webp" srcset="assets/photos/web/porto-sera-900.webp 900w, assets/photos/web/porto-sera-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy">
-        <img src="assets/photos/web/via-notte-1600.webp" srcset="assets/photos/web/via-notte-900.webp 900w, assets/photos/web/via-notte-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" loading="lazy">
+        <img src="assets/photos/segnaposto/favignana-2.svg" alt="" width="1600" height="1067" loading="lazy">
       </div>
       <div class="tint" id="tint" aria-hidden="true"></div>
       <div class="shade" aria-hidden="true"></div>
@@ -397,30 +356,29 @@
 
       <div class="chapters" id="chapters">
         <article class="chap" style="--img:url(assets/photos/web/marettimo-dall-alto-900.webp)">
-          <p class="when">08:00 · Mattina</p>
+          <p class="when">08:00 · Mattina · Marettimo</p>
           <h2>Sveglia sul porto.</h2>
           <p>L'ospite cerca dove dormire tra hotel, bed and breakfast e case vacanze. Trova la tua struttura, guarda le foto e ti scrive direttamente.</p>
         </article>
-        <article class="chap" style="--img:url(assets/photos/web/grotta-azzurra-900.webp)">
-          <p class="when">11:30 · Tarda mattina</p>
+        <article class="chap" style="--img:url(assets/photos/segnaposto/favignana-1.svg)">
+          <p class="when">11:30 · Tarda mattina · Favignana</p>
           <h2>Il mare lo aspetta.</h2>
           <p>Tour in barca, escursioni e sport, da filtrare per isola e per tipo di esperienza. Chi organizza le attività compare qui.</p>
         </article>
-        <article class="chap" style="--img:url(assets/photos/web/arco-faraglione-900.webp)">
-          <p class="when">15:30 · Pomeriggio</p>
+        <article class="chap" style="--img:url(assets/photos/segnaposto/levanzo-1.svg)">
+          <p class="when">15:30 · Pomeriggio · Levanzo</p>
           <h2>Grotte, calette, sentieri.</h2>
           <p>I luoghi meno noti, raccontati da chi vive sulle isole. L'ospite scopre le Egadi come le vive un local.</p>
         </article>
         <article class="chap" style="--img:url(assets/photos/web/porto-sera-900.webp)">
-          <p class="when">20:30 · Sera</p>
+          <p class="when">20:30 · Sera · Marettimo</p>
           <h2>Cena con vista.</h2>
           <p>Il ristorante giusto in base ai gusti, con foto, descrizione, posizione sulla mappa e contatto diretto.</p>
         </article>
-        <article class="chap" style="--img:url(assets/photos/web/via-notte-900.webp)">
-          <p class="when">23:00 · Notte</p>
+        <article class="chap" style="--img:url(assets/photos/segnaposto/favignana-2.svg)">
+          <p class="when">23:00 · Notte · Favignana</p>
           <h2>Domani si ricomincia.</h2>
-          <p>Ogni giornata come questa passa da una scheda curata. Zero commissioni, solo una quota di lancio di 79,99 € all'anno.</p>
-          <a class="btn btn-sun" href="#aderisci" data-mode="Adesione">Aderisci al progetto</a>
+          <p>Ogni giornata come questa passa da una scheda curata. Zero commissioni.</p>
         </article>
       </div>
 
@@ -434,7 +392,7 @@
           <div class="a-cats"><span><svg viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>Dormire</span><span><svg viewBox="0 0 24 24"><path d="M12 3v11M12 4l6 9h-6M3 17l2 3h14l2-3z"/></svg>Esperienze</span><span><svg viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/></svg>Mangiare</span><span><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mappa</span></div>
           <p class="a-h">In evidenza</p>
           <div class="a-card"><div class="ph-img"><img src="assets/photos/web/porto-giorno-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Camera con terrazza</b><small>Marettimo · Bed and breakfast</small><span class="a-stars">★★★★★</span></div></div>
-          <div class="a-card"><div class="ph-img"><img src="assets/photos/web/marettimo-dall-alto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Appartamento sul porto</b><small>Marettimo · Casa vacanze</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-card"><div class="ph-img"><img src="assets/photos/segnaposto/favignana-1.svg" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Appartamento sul porto</b><small>Favignana · Casa vacanze</small><span class="a-stars">★★★★★</span></div></div>
         </div>
         <div class="app-screen">
           <div class="a-status"><span>9:41</span><i></i></div>
@@ -442,10 +400,10 @@
           <p class="a-hello">Esperienze</p>
           <div class="a-chips"><span class="on">Tutte</span><span>In barca</span><span>A piedi</span><span>Mare</span></div>
           <div class="a-row"><div class="ph-img"><img src="assets/photos/web/arco-faraglione-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Giro dell'isola in barca</b><small>Mezza giornata · Marettimo</small><span class="a-stars">★★★★★</span></div></div>
-          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/grotta-azzurra-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Le grotte dal mare</b><small>2 ore · Marettimo</small><span class="a-stars">★★★★★</span></div></div>
-          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/marettimo-dall-alto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Escursione panoramica</b><small>Mezza giornata · A piedi</small><span class="a-stars">★★★★★</span></div></div>
-          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/porto-sera-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Aperitivo al tramonto</b><small>1 ora · Sul porto</small><span class="a-stars">★★★★★</span></div></div>
-          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/grotta-arco-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Snorkeling in baia</b><small>2 ore · Mare</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-row"><div class="ph-img"><img src="assets/photos/segnaposto/favignana-2.svg" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Le grotte dal mare</b><small>2 ore · Favignana</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-row"><div class="ph-img"><img src="assets/photos/segnaposto/levanzo-1.svg" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Escursione panoramica</b><small>Mezza giornata · Levanzo</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-row"><div class="ph-img"><img src="assets/photos/segnaposto/favignana-1.svg" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Aperitivo al tramonto</b><small>1 ora · Favignana</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-row"><div class="ph-img"><img src="assets/photos/segnaposto/levanzo-1.svg" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Snorkeling in baia</b><small>2 ore · Levanzo</small><span class="a-stars">★★★★★</span></div></div>
           <div class="a-row"><div class="ph-img"><img src="assets/photos/web/porto-giorno-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Giro in barca a vela</b><small>Giornata intera · In barca</small><span class="a-stars">★★★★★</span></div></div>
         </div>
         <div class="app-screen">
@@ -470,13 +428,13 @@
 
   <!-- Perché aderire -->
   <section class="why" id="perche" aria-labelledby="perche-t">
-    <h2 class="big" id="perche-t">Perché aderire a Travel Egadi</h2>
+    <h2 class="big" id="perche-t">Perché Travel Egadi</h2>
     <p class="sub">Pubblicizziamo alloggi, ristorazione ed esperienze per connetterti direttamente ai turisti, senza intermediari. Più visibilità, contatti immediati e statistiche in tempo reale per valorizzare il tuo lavoro.</p>
     <ul class="cards">
       <li>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.2"/><circle cx="17" cy="17" r="2.2"/></svg></div>
         <h3>Zero commissioni</h3>
-        <p>Basta con le commissioni esagerate delle grandi piattaforme. Paghi solo una quota di lancio di 79,99 € all'anno.</p>
+        <p>Basta con le commissioni esagerate delle grandi piattaforme.</p>
       </li>
       <li>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
@@ -501,21 +459,6 @@
   <section class="how" aria-labelledby="come-t">
     <h2 class="big" id="come-t">Come funziona</h2>
     <p class="sub">Gli utenti scaricano l'app, trovano la tua attività tramite la mappa digitale o gli itinerari consigliati dai local, e ti contattano o prenotano direttamente in un clic.</p>
-    <h3 class="steps-title">Come si entra, in tre passi</h3>
-    <ol class="steps">
-      <li>
-        <h3>Compili il modulo</h3>
-        <p>Bastano pochi dati sulla tua attività. Se hai solo domande, scegli «Voglio informazioni».</p>
-      </li>
-      <li>
-        <h3>Prepariamo la scheda</h3>
-        <p>Ti contattiamo e ti diciamo cosa serve: almeno 5 foto di qualità e una descrizione fino a 1.000 caratteri. Logo e listino, se li hai.</p>
-      </li>
-      <li>
-        <h3>Sei nell'app</h3>
-        <p>La tua scheda va online nell'app e gli ospiti iniziano a trovarti.</p>
-      </li>
-    </ol>
   </section>
 
   <!-- Le isole -->
@@ -526,104 +469,16 @@
       <li><b>Levanzo</b><span>La più piccola e tranquilla, con la Grotta del Genovese.</span></li>
       <li><b>Marettimo</b><span>La più lontana e selvaggia, tra sentieri, grotte e mare profondo.</span></li>
     </ul>
-    <figure>
-      <img src="assets/photos/web/porto-giorno-1600.webp" srcset="assets/photos/web/porto-giorno-900.webp 900w, assets/photos/web/porto-giorno-1600.webp 1600w" sizes="(max-width: 1600px) 100vw, 1600px" alt="Il porto di Marettimo con barche e case bianche sotto la montagna" width="1600" height="500" loading="lazy">
-      <figcaption>Il porto di Marettimo.</figcaption>
-    </figure>
+    <div class="carousel" id="carousel" role="region" aria-roledescription="carosello" aria-label="Le tre isole">
+      <div class="track" tabindex="0">
+        <figure class="slide"><img src="assets/photos/segnaposto/favignana-1.svg" alt="Favignana, foto in arrivo" width="1600" height="900" loading="lazy"><figcaption>Favignana</figcaption></figure>
+        <figure class="slide"><img src="assets/photos/segnaposto/levanzo-1.svg" alt="Levanzo, foto in arrivo" width="1600" height="900" loading="lazy"><figcaption>Levanzo</figcaption></figure>
+        <figure class="slide"><img src="assets/photos/web/porto-giorno-1600.webp" srcset="assets/photos/web/porto-giorno-900.webp 900w, assets/photos/web/porto-giorno-1600.webp 1600w" sizes="(max-width: 1600px) 100vw, 1600px" alt="Il porto di Marettimo con barche e case bianche sotto la montagna" width="1600" height="900" loading="lazy"><figcaption>Marettimo</figcaption></figure>
+      </div>
+      <div class="car-nav"><button type="button" data-step="-1" aria-label="Isola precedente">&#8249;</button><span class="dots"></span><button type="button" data-step="1" aria-label="Isola successiva">&#8250;</button></div>
+    </div>
   </section>
 
-  <!-- Modulo -->
-  <div class="join-wrap">
-    <section class="join" id="aderisci" aria-labelledby="aderisci-t">
-      <div class="txt">
-        <h2 id="aderisci-t">Aderisci al progetto</h2>
-        <p>Compila il modulo: ti ricontattiamo per preparare insieme la scheda della tua attività. Se vuoi prima capire meglio, scegli «Voglio informazioni».</p>
-        <p class="offer">Zero commissioni, solo una quota di lancio di 79,99 € all'anno, meno di 22 centesimi al giorno, per avere visibilità totale. Un'offerta speciale riservata solo a chi sale a bordo adesso.</p>
-        <p class="fee"><b>Quota annuale: 79,99 € IVA inclusa.</b> Durata dell'adesione: 12 mesi dalla data di attivazione.</p>
-        <ul class="incl" aria-label="Cosa comprende l'adesione">
-          <li>Scheda dedicata all'interno dell'app</li>
-          <li>Pubblicazione di foto e descrizione</li>
-          <li>Contatti diretti con gli utenti</li>
-          <li>Presenza nelle ricerche per categoria e località</li>
-          <li>Statistiche di visualizzazione e di contatto</li>
-        </ul>
-        <p class="who-behind">Il team di Travel Egadi è guidato da Concetta Spataro, esperta del settore turistico con anni di esperienza nell'accoglienza e nell'organizzazione di tour.</p>
-        <div class="direct" id="direct" aria-label="Contatti diretti"></div>
-      </div>
-
-      <div class="card" id="card">
-        <form id="join-form" novalidate>
-          <fieldset class="mode">
-            <legend class="sr">Cosa vuoi fare</legend>
-            <label><input type="radio" name="richiesta" value="Adesione" checked><span>Voglio aderire</span></label>
-            <label><input type="radio" name="richiesta" value="Informazioni"><span>Voglio informazioni</span></label>
-          </fieldset>
-
-          <div class="grid">
-            <div class="f full">
-              <label for="attivita">Nome dell'attività <span class="req" aria-hidden="true">*</span></label>
-              <input id="attivita" name="attivita" type="text" autocomplete="organization" required>
-            </div>
-            <div class="f">
-              <label for="tipologia">Tipologia <span class="req" aria-hidden="true">*</span></label>
-              <select id="tipologia" name="tipologia" required>
-                <option value="" selected disabled>Scegli</option>
-                <option>Hotel</option>
-                <option>Bed and breakfast</option>
-                <option>Casa vacanze</option>
-                <option>Ristorante</option>
-                <option>Escursioni e tour</option>
-                <option>Noleggio</option>
-                <option>Servizi turistici</option>
-                <option>Altro</option>
-              </select>
-            </div>
-            <div class="f">
-              <label for="isola">Isola <span class="req" aria-hidden="true">*</span></label>
-              <select id="isola" name="isola" required>
-                <option value="" selected disabled>Scegli</option>
-                <option>Favignana</option>
-                <option>Levanzo</option>
-                <option>Marettimo</option>
-              </select>
-            </div>
-            <div class="f">
-              <label for="referente">Il tuo nome <span class="req" aria-hidden="true">*</span></label>
-              <input id="referente" name="referente" type="text" autocomplete="name" required>
-            </div>
-            <div class="f">
-              <label for="telefono">Telefono o WhatsApp <span class="req" aria-hidden="true">*</span></label>
-              <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required>
-            </div>
-            <div class="f full">
-              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div class="f full">
-              <label for="messaggio">Messaggio <span style="font-weight:400">(facoltativo)</span></label>
-              <textarea id="messaggio" name="messaggio" rows="3"></textarea>
-            </div>
-            <div class="hp" aria-hidden="true"><label>Lascia vuoto questo campo <input type="text" name="sito" tabindex="-1" autocomplete="off"></label></div>
-            <div class="f full consent">
-              <input id="consenso" name="consenso" type="checkbox" required>
-              <label for="consenso" style="margin:0;font-weight:400;color:var(--ink)">Acconsento al trattamento dei miei dati per essere ricontattato riguardo a Travel Egadi, come spiegato nell'<a href="privacy.html" target="_blank" rel="noopener">informativa privacy</a>.</label>
-            </div>
-          </div>
-
-          <div class="captcha" id="captcha"></div>
-          <div class="send">
-            <button class="btn btn-sea" type="submit" id="send">Invia la richiesta</button>
-          </div>
-          <p class="status" id="status" role="status" aria-live="polite"></p>
-        </form>
-
-        <div class="thanks" id="thanks" tabindex="-1">
-          <h3>Grazie, richiesta inviata.</h3>
-          <p>Ti ricontattiamo al più presto all'email o al numero che hai indicato.</p>
-        </div>
-      </div>
-    </section>
-  </div>
 </main>
 
 <footer>
@@ -631,18 +486,21 @@
     <a class="brand" href="#"><img src="assets/logo-icona.png" alt="" width="44" height="44">Travel Egadi</a>
     <nav aria-label="Piè di pagina">
       <a href="#giornata">La giornata</a>
-      <a href="#perche">Perché aderire</a>
+      <a href="#perche">Perché Travel Egadi</a>
       <a href="#isole">Le isole</a>
-      <a href="#aderisci">Aderisci</a>
     </nav>
+  </div>
+  <div class="foot foot-extra">
+    <div class="social">
+      <a href="#" data-social="instagram">Instagram</a>
+      <a href="#" data-social="facebook">Facebook</a>
+      <a href="#" data-social="tiktok">TikTok</a>
+      <a href="mailto:travelegadi@gmail.com">travelegadi@gmail.com</a>
+    </div>
+    <div class="prov">Logo Libero Consorzio Comunale di Trapani</div>
   </div>
   <p class="legal"><span>Travel Egadi, Smart Egadi Islands 4.0</span><span>Favignana, Levanzo, Marettimo</span><a href="privacy.html">Privacy e cookie</a></p>
 </footer>
-
-<div class="dock" id="dock" aria-label="Azioni rapide">
-  <a class="btn btn-sea" href="#aderisci" data-mode="Adesione">Aderisci al progetto</a>
-  <a class="btn btn-wa" id="dock-wa" href="#" hidden>WhatsApp</a>
-</div>
 
 <script>
 /* Le impostazioni (modulo, contatti) stanno in config.js */
@@ -661,6 +519,7 @@ var CONFIG = window.TE_CONFIG || { formEndpoint: '', contactEmail: '', whatsapp:
   var tint = document.getElementById('tint'), clock = document.getElementById('clock'), part = document.getElementById('part');
   var N = bgs.length;
   var parts = ['Mattina', 'Tarda mattina', 'Pomeriggio', 'Sera', 'Notte'];
+  var isles = ['Marettimo', 'Favignana', 'Levanzo', 'Marettimo', 'Favignana'];
   var hours = [8, 11.5, 15.5, 20.5, 23];
   var tints = [[255,190,110,.18], [16,112,184,.06], [255,170,80,.14], [11,39,68,.18], [6,18,38,.40]];   // colore del cielo per tappa
   var ticking = false;
@@ -703,7 +562,7 @@ var CONFIG = window.TE_CONFIG || { formEndpoint: '', contactEmail: '', whatsapp:
     var h = hours[i] + (hours[i + 1] - hours[i]) * f, hh = Math.floor(h), mm = Math.floor((h - hh) * 60 / 5) * 5;
     clock.textContent = (hh < 10 ? '0' : '') + hh + ':' + (mm < 10 ? '0' : '') + mm;
     var near = Math.round(s);
-    part.textContent = parts[near];
+    part.textContent = parts[near] + ' · ' + isles[near];
     ticks.forEach(function (t, k) { t.className = k === near ? 'on' : ''; });
   }
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
@@ -712,96 +571,37 @@ var CONFIG = window.TE_CONFIG || { formEndpoint: '', contactEmail: '', whatsapp:
   update();
 })();
 
-/* ===== Barra di azioni su mobile: compare dopo lo scrollstory e sparisce sul modulo ===== */
+/* ===== Carosello delle isole ===== */
 (function () {
-  var dock = document.getElementById('dock'), story = document.getElementById('story'), join = document.getElementById('aderisci');
-  if (!dock || !story || !join) return;
-  var wa = document.getElementById('dock-wa');
-  if (CONFIG.whatsapp) { wa.href = 'https://wa.me/' + CONFIG.whatsapp.replace(/\D/g, ''); wa.hidden = false; }
-  var ticking = false;
-  function upd() {
-    ticking = false;
-    var vh = window.innerHeight;
-    var pastStory = story.getBoundingClientRect().bottom < vh * 0.5;
-    var onForm = join.getBoundingClientRect().top < vh * 0.7 && join.getBoundingClientRect().bottom > 0;
-    dock.classList.toggle('show', pastStory && !onForm);
-  }
-  function on() { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
-  window.addEventListener('scroll', on, { passive: true });
-  window.addEventListener('resize', on);
-  upd();
+  var box = document.getElementById('carousel');
+  var track = box.querySelector('.track'), dots = box.querySelector('.dots');
+  var n = track.children.length, timer = null;
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+  function go(i) { track.scrollTo({ left: ((i + n) % n) * track.clientWidth, behavior: calm ? 'auto' : 'smooth' }); }
+  function stop() { clearInterval(timer); timer = null; }
+  function mark() { Array.prototype.forEach.call(dots.children, function (d, k) { d.className = k === current() ? 'on' : ''; }); }
+  for (var k = 0; k < n; k++) dots.appendChild(document.createElement('i'));
+  Array.prototype.forEach.call(box.querySelectorAll('[data-step]'), function (b) {
+    b.addEventListener('click', function () { stop(); go(current() + Number(b.getAttribute('data-step'))); });
+  });
+  ['pointerdown', 'keydown', 'wheel', 'focusin'].forEach(function (e) { box.addEventListener(e, stop, { passive: true }); });
+  track.addEventListener('scroll', mark, { passive: true });
+  mark();
+  /* scorre da solo finché nessuno lo tocca, e solo quando è visibile */
+  if (!calm) timer = setInterval(function () {
+    var r = box.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) go(current() + 1);
+  }, 5000);
 })();
 
-/* ===== Modulo ===== */
+/* ===== Social ed email (indirizzi in config.js) ===== */
 (function () {
-  var form = document.getElementById('join-form');
-  var card = document.getElementById('card');
-  var statusEl = document.getElementById('status');
-  var btn = document.getElementById('send');
-  var thanks = document.getElementById('thanks');
-
-  /* i pulsanti "Aderisci" e "Chiedi informazioni" scelgono il tipo di richiesta */
-  Array.prototype.forEach.call(document.querySelectorAll('[data-mode]'), function (a) {
-    a.addEventListener('click', function () {
-      var radio = form.querySelector('input[name="richiesta"][value="' + a.getAttribute('data-mode') + '"]');
-      if (radio) radio.checked = true;
-    });
-  });
-
-  /* contatti diretti, mostrati solo se compilati in CONFIG */
-  var direct = document.getElementById('direct');
-  function addLink(text, href, cls) {
-    var a = document.createElement('a');
-    a.className = 'btn ' + cls; a.textContent = text; a.href = href;
-    direct.appendChild(a); direct.classList.add('on');
-  }
-  if (CONFIG.contactEmail) addLink('Scrivici una email', 'mailto:' + CONFIG.contactEmail, 'btn-ink');
-  if (CONFIG.whatsapp) addLink('Scrivici su WhatsApp', 'https://wa.me/' + CONFIG.whatsapp.replace(/\D/g, ''), 'btn-ink');
-
-  // Verifica anti-spam Cloudflare Turnstile: si attiva solo se in config.js c'è la chiave del sito
-  var captcha = null;
-  if (CONFIG.turnstileSiteKey) {
-    window.onTurnstileLoad = function () {
-      captcha = window.turnstile.render('#captcha', { sitekey: CONFIG.turnstileSiteKey, language: 'it' });
-    };
-    var ts = document.createElement('script');
-    ts.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad';
-    ts.async = true; ts.defer = true;
-    document.head.appendChild(ts);
-  }
-
-  function say(msg, kind) { statusEl.textContent = msg; statusEl.className = 'status' + (kind ? ' ' + kind : ''); }
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    say('');
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-    var data = {};
-    new FormData(form).forEach(function (v, k) { data[k] = v; });
-    if (data.sito) { card.classList.add('sent'); return; }   // campo trappola riempito da un robot: si finge l'invio
-    delete data.sito;
-    data._subject = 'Travel Egadi: ' + data.richiesta + ' - ' + data.attivita;
-
-    if (!CONFIG.formEndpoint) {
-      say('Il modulo non è ancora attivo: in questa versione di prova non viene inviato nulla.', 'err');
-      return;
-    }
-    if (CONFIG.turnstileSiteKey && !data['cf-turnstile-response']) {
-      say('Attendi la verifica anti-spam qui sopra e riprova.', 'err');
-      return;
-    }
-    btn.disabled = true; say('Invio in corso…');
-    // Google Apps Script non risponde alla richiesta preliminare CORS: gli si manda il JSON come testo semplice
-    var appsScript = /^https:\/\/script\.google\.com\//.test(CONFIG.formEndpoint);
-    var headers = appsScript ? { 'Content-Type': 'text/plain;charset=utf-8' } : { 'Content-Type': 'application/json', 'Accept': 'application/json' };
-    fetch(CONFIG.formEndpoint, { method: 'POST', headers: headers, body: JSON.stringify(data) })
-      .then(function (res) { if (!res.ok) throw new Error(res.status); return appsScript ? res.json() : { ok: true }; })
-      .then(function (r) { if (!r.ok) throw new Error(r.errore); })
-      .then(function () { card.classList.add('sent'); thanks.focus(); })
-      .catch(function () { btn.disabled = false; if (captcha !== null) window.turnstile.reset(captcha); say('Invio non riuscito. Riprova tra poco' + (CONFIG.contactEmail || CONFIG.whatsapp ? ' o scrivici direttamente.' : '.'), 'err'); });
+  var social = CONFIG.social || {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-social]'), function (a) {
+    var url = social[a.getAttribute('data-social')];
+    if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+    else a.addEventListener('click', function (e) { e.preventDefault(); });
   });
 })();
 </script>
