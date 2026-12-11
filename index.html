@@ -248,7 +248,8 @@
   .foot-extra { margin-top: 28px; }
   .social { display: flex; flex-wrap: wrap; gap: 10px; }
   .social a { text-decoration: none; font-weight: 600; font-size: 16px; padding: 8px 18px; border-radius: 999px; box-shadow: inset 0 0 0 2px var(--slate); color: var(--slate); }
-  .prov { padding: 18px 22px; border: 2px dashed var(--slate); border-radius: 14px; color: var(--slate); font-size: 14px; font-weight: 600; max-width: 260px; text-align: center; }
+  .prov { display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 600; line-height: 1.3; color: var(--slate); }
+  .prov img { width: 72px; height: 72px; border-radius: 12px; }
   .legal { margin: 36px 0 0; font-size: 15px; color: var(--slate); display: flex; flex-wrap: wrap; gap: 6px 28px; }
 
   /* ===== Schermi medi e piccoli ===== */
@@ -319,7 +320,7 @@
           <div class="a-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span><b>Cerca</b><small>Dove · Date · Ospiti</small></span></div>
           <div class="a-cats"><span><svg viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>Dormire</span><span><svg viewBox="0 0 24 24"><path d="M12 3v11M12 4l6 9h-6M3 17l2 3h14l2-3z"/></svg>Esperienze</span><span><svg viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/></svg>Mangiare</span><span><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mappa</span></div>
           <p class="a-h">In evidenza</p>
-          <div class="a-card"><div class="ph-img"><img src="assets/photos/web/porto-giorno-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Camera con terrazza</b><small>Marettimo · Bed and breakfast</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-card"><div class="ph-img"><img src="assets/photos/web/marettimo-porto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Camera con terrazza</b><small>Marettimo · Bed and breakfast</small><span class="a-stars">★★★★★</span></div></div>
           <div class="a-card"><div class="ph-img"><img src="assets/photos/web/favignana-porto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Appartamento sul porto</b><small>Favignana · Casa vacanze</small><span class="a-stars">★★★★★</span></div></div>
         </div></div></div>
     </div>
@@ -343,10 +344,10 @@
   <section class="story on-photo" id="story" aria-label="Una giornata alle Egadi, dalla mattina alla notte">
     <div class="stage" id="stage">
       <div class="bg" aria-hidden="true">
-        <img src="assets/photos/web/marettimo-dall-alto-1600.webp" srcset="assets/photos/web/marettimo-dall-alto-900.webp 900w, assets/photos/web/marettimo-dall-alto-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067">
+        <img src="assets/photos/web/marettimo-porto-1600.webp" srcset="assets/photos/web/marettimo-porto-900.webp 900w, assets/photos/web/marettimo-porto-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1200">
         <img src="assets/photos/web/favignana-cala-1600.webp" srcset="assets/photos/web/favignana-cala-900.webp 900w, assets/photos/web/favignana-cala-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1200" loading="lazy">
         <img src="assets/photos/web/levanzo-cala-1600.webp" srcset="assets/photos/web/levanzo-cala-900.webp 900w, assets/photos/web/levanzo-cala-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1200" loading="lazy">
-        <img src="assets/photos/web/porto-sera-1600.webp" srcset="assets/photos/web/porto-sera-900.webp 900w, assets/photos/web/porto-sera-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy">
+        <img src="assets/photos/web/marettimo-tramonto-1600.webp" srcset="assets/photos/web/marettimo-tramonto-900.webp 900w, assets/photos/web/marettimo-tramonto-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="805" loading="lazy">
         <img src="assets/photos/web/favignana-via-1600.webp" srcset="assets/photos/web/favignana-via-900.webp 900w, assets/photos/web/favignana-via-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" loading="lazy">
       </div>
       <div class="tint" id="tint" aria-hidden="true"></div>
@@ -355,7 +356,7 @@
       <div class="clock" aria-hidden="true"><b id="clock">08:00</b><span id="part">Mattina</span></div>
 
       <div class="chapters" id="chapters">
-        <article class="chap" style="--img:url(assets/photos/web/marettimo-dall-alto-900.webp)">
+        <article class="chap" style="--img:url(assets/photos/web/marettimo-porto-900.webp)">
           <p class="when">08:00 · Mattina · Marettimo</p>
           <h2>Sveglia sul porto.</h2>
           <p>L'ospite cerca dove dormire tra hotel, bed and breakfast e case vacanze. Trova la tua struttura, guarda le foto e ti scrive direttamente.</p>
@@ -370,7 +371,7 @@
           <h2>Grotte, calette, sentieri.</h2>
           <p>I luoghi meno noti, raccontati da chi vive sulle isole. L'ospite scopre le Egadi come le vive un local.</p>
         </article>
-        <article class="chap" style="--img:url(assets/photos/web/porto-sera-900.webp)">
+        <article class="chap" style="--img:url(assets/photos/web/marettimo-tramonto-900.webp)">
           <p class="when">20:30 · Sera · Marettimo</p>
           <h2>Cena con vista.</h2>
           <p>Il ristorante giusto in base ai gusti, con foto, descrizione, posizione sulla mappa e contatto diretto.</p>
@@ -391,7 +392,7 @@
           <div class="a-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span><b>Cerca</b><small>Dove · Date · Ospiti</small></span></div>
           <div class="a-cats"><span><svg viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>Dormire</span><span><svg viewBox="0 0 24 24"><path d="M12 3v11M12 4l6 9h-6M3 17l2 3h14l2-3z"/></svg>Esperienze</span><span><svg viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/></svg>Mangiare</span><span><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mappa</span></div>
           <p class="a-h">In evidenza</p>
-          <div class="a-card"><div class="ph-img"><img src="assets/photos/web/porto-giorno-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Camera con terrazza</b><small>Marettimo · Bed and breakfast</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-card"><div class="ph-img"><img src="assets/photos/web/marettimo-porto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Camera con terrazza</b><small>Marettimo · Bed and breakfast</small><span class="a-stars">★★★★★</span></div></div>
           <div class="a-card"><div class="ph-img"><img src="assets/photos/web/favignana-porto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Appartamento sul porto</b><small>Favignana · Casa vacanze</small><span class="a-stars">★★★★★</span></div></div>
         </div>
         <div class="app-screen">
@@ -399,16 +400,16 @@
           <div class="a-top"><img src="assets/logo-icona.png" alt="" width="64" height="64">Travel Egadi</div>
           <p class="a-hello">Esperienze</p>
           <div class="a-chips"><span class="on">Tutte</span><span>In barca</span><span>A piedi</span><span>Mare</span></div>
-          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/arco-faraglione-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Giro dell'isola in barca</b><small>Mezza giornata · Marettimo</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/marettimo-grotta-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Giro dell'isola in barca</b><small>Mezza giornata · Marettimo</small><span class="a-stars">★★★★★</span></div></div>
           <div class="a-row"><div class="ph-img"><img src="assets/photos/web/favignana-grotta-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Le grotte dal mare</b><small>2 ore · Favignana</small><span class="a-stars">★★★★★</span></div></div>
           <div class="a-row"><div class="ph-img"><img src="assets/photos/web/levanzo-porto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Escursione panoramica</b><small>Mezza giornata · Levanzo</small><span class="a-stars">★★★★★</span></div></div>
           <div class="a-row"><div class="ph-img"><img src="assets/photos/web/favignana-via-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Aperitivo al tramonto</b><small>1 ora · Favignana</small><span class="a-stars">★★★★★</span></div></div>
           <div class="a-row"><div class="ph-img"><img src="assets/photos/web/levanzo-cala-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Snorkeling in baia</b><small>2 ore · Levanzo</small><span class="a-stars">★★★★★</span></div></div>
-          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/porto-giorno-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Giro in barca a vela</b><small>Giornata intera · In barca</small><span class="a-stars">★★★★★</span></div></div>
+          <div class="a-row"><div class="ph-img"><img src="assets/photos/web/marettimo-porto-900.webp" alt="" loading="lazy" decoding="async"></div><div class="t"><b>Giro in barca a vela</b><small>Giornata intera · In barca</small><span class="a-stars">★★★★★</span></div></div>
         </div>
         <div class="app-screen">
           <div class="a-status"><span>9:41</span><i></i></div>
-          <div class="a-hero"><img src="assets/photos/web/porto-sera-900.webp" alt="" loading="lazy" decoding="async"><span class="a-back"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></span></div>
+          <div class="a-hero"><img src="assets/photos/web/marettimo-tramonto-900.webp" alt="" loading="lazy" decoding="async"><span class="a-back"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></span></div>
           <p class="a-title">Cena di pesce sul porto</p>
           <p class="a-loc"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Marettimo · Ristorante <span class="a-stars">★★★★★</span></p>
           <div class="a-chips"><span class="on">Menù</span><span>Foto</span><span>Dove siamo</span></div>
@@ -473,7 +474,7 @@
       <div class="track" tabindex="0">
         <figure class="slide"><img src="assets/photos/web/favignana-porto-1600.webp" srcset="assets/photos/web/favignana-porto-900.webp 900w, assets/photos/web/favignana-porto-1600.webp 1600w" sizes="100vw" alt="Il porto e il paese di Favignana visti dall'alto" width="1600" height="900" loading="lazy"><figcaption>Favignana</figcaption></figure>
         <figure class="slide"><img src="assets/photos/web/levanzo-porto-1600.webp" srcset="assets/photos/web/levanzo-porto-900.webp 900w, assets/photos/web/levanzo-porto-1600.webp 1600w" sizes="100vw" alt="Il porto di Levanzo, con le case bianche sotto la montagna" width="1600" height="900" loading="lazy"><figcaption>Levanzo</figcaption></figure>
-        <figure class="slide"><img src="assets/photos/web/porto-giorno-1600.webp" srcset="assets/photos/web/porto-giorno-900.webp 900w, assets/photos/web/porto-giorno-1600.webp 1600w" sizes="(max-width: 1600px) 100vw, 1600px" alt="Il porto di Marettimo con barche e case bianche sotto la montagna" width="1600" height="900" loading="lazy"><figcaption>Marettimo</figcaption></figure>
+        <figure class="slide"><img src="assets/photos/web/marettimo-porto-1600.webp" srcset="assets/photos/web/marettimo-porto-900.webp 900w, assets/photos/web/marettimo-porto-1600.webp 1600w" sizes="(max-width: 1600px) 100vw, 1600px" alt="Il porto di Marettimo con barche e case bianche sotto la montagna" width="1600" height="1200" loading="lazy"><figcaption>Marettimo</figcaption></figure>
       </div>
       <div class="car-nav"><button type="button" data-step="-1" aria-label="Isola precedente">&#8249;</button><span class="dots"></span><button type="button" data-step="1" aria-label="Isola successiva">&#8250;</button></div>
     </div>
@@ -497,7 +498,7 @@
       <a href="#" data-social="tiktok">TikTok</a>
       <a href="mailto:travelegadi@gmail.com">travelegadi@gmail.com</a>
     </div>
-    <div class="prov">Logo Libero Consorzio Comunale di Trapani</div>
+    <div class="prov"><img src="assets/logo-libero-consorzio-trapani.svg" alt="" width="72" height="72"><span>Libero Consorzio Comunale<br>di Trapani</span></div>
   </div>
   <p class="legal"><span>Travel Egadi, Smart Egadi Islands 4.0</span><span>Favignana, Levanzo, Marettimo</span><a href="privacy.html">Privacy e cookie</a><a href="crediti.html">Crediti foto</a></p>
 </footer>

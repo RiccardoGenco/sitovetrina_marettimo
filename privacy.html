@@ -38,7 +38,7 @@
   <p>Questa pagina spiega quali dati personali raccoglie il sito di Travel Egadi, perché e come li trattiamo, ai sensi del Regolamento UE 2016/679 (GDPR).</p>
 
   <h2>Titolare del trattamento</h2>
-  <p><span data-k="titolare"></span>, <span data-k="sedeTitolare"></span>.<br>Per qualsiasi richiesta sui tuoi dati: <span data-k="emailPrivacy" data-mail></span>.</p>
+  <p><span data-k="titolare"></span><span data-opt="sedeTitolare"></span>.<br>Per qualsiasi richiesta sui tuoi dati: <span data-k="emailPrivacy" data-mail></span>.</p>
 
   <h2>Quali dati raccogliamo</h2>
   <p>Il sito al momento non ha moduli. Riceviamo dati personali solo se ci scrivi via email: il tuo indirizzo e quello che inserisci nel messaggio.</p>
@@ -61,6 +61,10 @@
 <footer><a href="./">Torna al sito</a></footer>
 <script>
   var C = window.TE_CONFIG || {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-opt]'), function (el) {
+    var v = (C[el.getAttribute('data-opt')] || '').trim();
+    if (v) el.textContent = ', ' + v;
+  });
   Array.prototype.forEach.call(document.querySelectorAll('[data-k]'), function (el) {
     var v = (C[el.getAttribute('data-k')] || '').trim();
     if (!v) { el.textContent = '[da compilare in config.js]'; el.className = 'todo'; return; }

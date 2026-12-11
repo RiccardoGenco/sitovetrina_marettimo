@@ -22,7 +22,7 @@ window.TE_CONFIG = {
   /* INFORMATIVA PRIVACY (privacy.html) */
   titolare: 'Myland Travels', // nome e cognome o ragione sociale del titolare del trattamento
   sedeTitolare: '',      // indirizzo, partita IVA o codice fiscale del titolare
-  emailPrivacy: '',      // email a cui scrivere per esercitare i diritti sui dati
+  emailPrivacy: 'travelegadi@gmail.com',      // email a cui scrivere per esercitare i diritti sui dati
   fornitoreModulo: 'Google (Apps Script e Fogli Google)', // servizio che riceve il modulo, per esempio Formspree
-  dataAggiornamento: ''  // data dell'ultimo aggiornamento, per esempio 7 novembre 2026
+  dataAggiornamento: '11 dicembre 2026'  // data dell'ultimo aggiornamento, per esempio 7 novembre 2026
 };
