@@ -6,18 +6,6 @@ Stato: **sito definitivo in preparazione**. `index.html` unisce lo stile semplic
 
 Si apre con un doppio clic su `index.html` (le immagini e il font sono nella cartella `assets/`, non serve connessione).
 
-## Le tre bozze
-
-Restano in `prototypes/`. La pagina di confronto è [`prototypes/index.html`](prototypes/index.html). Le bozze usano ancora i font di Google Fonts, quindi serve la connessione.
-
-| Bozza | Idea | File |
-|---|---|---|
-| A, Solare | Carosello 3D animato delle schermate dell'app, sole e onde del logo | [`prototypes/stile-a-solare/index.html`](prototypes/stile-a-solare/index.html) |
-| B, Carta nautica | Carta interattiva: zoom sulle isole, traghetto e schede d'esempio | [`prototypes/stile-b-carta/index.html`](prototypes/stile-b-carta/index.html) |
-| C, Ora blu | Scrollstory "una giornata a Marettimo" dall'alba alla notte | [`prototypes/stile-c-ora-blu/index.html`](prototypes/stile-c-ora-blu/index.html) |
-
-Le tre bozze hanno gli stessi contenuti e le stesse sezioni (hero, quattro voci dell'app, tre isole, partner, contatti). Il modulo email non è ancora collegato a nessun servizio.
-
 ## Documentazione
 
 | File | Contenuto |
