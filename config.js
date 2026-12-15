@@ -13,7 +13,7 @@ window.TE_CONFIG = {
   social: {
     instagram: 'https://www.instagram.com/travelegadi/',
     facebook: 'https://www.facebook.com/profile.php?id=61597725264437',
-    tiktok: 'https://www.tiktok.com/@travelegadi'
+    tiktok: 'https://www.tiktok.com/@travelegadi5'
   },
 
   /* ANTI-SPAM (facoltativo) */
