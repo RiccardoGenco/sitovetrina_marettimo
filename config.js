@@ -11,9 +11,9 @@ window.TE_CONFIG = {
 
   /* SOCIAL: finché un indirizzo è vuoto il pulsante si vede ma non porta da nessuna parte */
   social: {
-    instagram: '',
+    instagram: 'https://www.instagram.com/travelegadi/',
     facebook: '',
-    tiktok: ''
+    tiktok: 'https://www.tiktok.com/@travelegadi'
   },
 
   /* ANTI-SPAM (facoltativo) */
